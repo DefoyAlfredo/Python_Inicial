@@ -171,10 +171,10 @@ __pycache__/
 *.pyc
 
 # Base de datos local
-veteri*aria.db
+veteriaria.db
 
 # Configuración IDE
-.vsco*e/
+.vscoce/
 .idea/
 
 # Variables de entorno
