@@ -1,0 +1,47 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compilados
+*.so
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Variables de entorno
+.env
+.env.*
+
+# Base de datos
+*.db
+*.sqlite3
+
+# Configuración de VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Memorias locales del asistente
+memory.json
+chat_history.json
